@@ -69,9 +69,9 @@ export default function Comparison() {
         <div className="ev-intro">
           <div className="ev-kicker">THE DIFFERENCE</div>
           <h2>
-            Beyond Authentication.
+            Beyond authentication.
             <br />
-            A lasting Journey.
+            A record that lasts.
           </h2>
         </div>
 

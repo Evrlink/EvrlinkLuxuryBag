@@ -29,9 +29,9 @@ const frutiger = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Evrlink — Luxury Ownership Infrastructure",
+  title: "Evrlink | Reference Cards for Luxury Brands",
   description:
-    "Evrlink is the infrastructure that connects luxury brands to the lifetime value of their products. Digital ownership passports powered by invisible microchips.",
+    "Evrlink gives luxury brands a Reference Card for every piece sold. Issued at checkout, kept by your customer, recorded on Base.",
 };
 
 export default function RootLayout({

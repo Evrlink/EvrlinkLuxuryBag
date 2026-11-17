@@ -55,8 +55,9 @@ export default function HeroNew() {
         </h1>
         <div className="ev-hero__rule" aria-hidden />
         <p>
-          A digital record that continues to carry your brand&apos;s story and
-          heritage, keeping your brand&apos;s prestige present beyond the sale.
+          Every piece you sell leaves with a Reference Card. Your story, your
+          heritage and every detail of the piece, kept by your customer long
+          after the first sale.
         </p>
         <a href="#contact" className="ev-hero__cta">
           Request meeting

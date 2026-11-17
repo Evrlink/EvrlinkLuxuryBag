@@ -2,23 +2,23 @@ export default function BenefitsNew() {
   const benefits = [
     {
       num: "01",
-      title: "Extend brand value",
-      body: "Enrich cards with official product data. Keep craftsmanship, provenance and heritage that make the piece distinctive connected beyond the sale. Your story deserves to live on.",
+      title: "STAY WITH YOUR CUSTOMER",
+      body: "Product details travel with every piece. The craftsmanship, provenance and heritage that make it distinctive stay connected beyond the sale. Your story deserves to live on.",
     },
     {
       num: "02",
-      title: "Continue connection after sale",
-      body: "Customer-facing cards give customers an authentic brand issued card they can revisit, deploy and utilize. Customers have a reference that connects and extends value beyond sale.",
+      title: "CONTINUE CONNECTION AFTER SALE",
+      body: "Give customers an authentic brand issued card they can revisit, deploy and utilize. Customers have a reference that connects and extends value beyond sale.",
     },
     {
       num: "03",
-      title: "Create a lasting reference",
-      body: "Your brand extracts and attaches the details you want referenced, so the lasting story is authentic throughout the product's lifecycle. Important details continue unfolding.",
+      title: "AN OFFICIAL RECORD FOR EVERY PIECE",
+      body: "Give every sale the kind of record the great houses provide. You choose the card references: materials, origin, collection, craftsmanship. Important details continue unfolding.",
     },
     {
       num: "04",
-      title: "Enriched for agents",
-      body: "Cards are AEO optimized and data enriched for agent crawlability, helping your brand index details that matter.",
+      title: "FOUND BY AI SEARCH",
+      body: "Cards are structured so AI assistants and search engines can read your product details. When someone asks about your piece, the details come from you.",
     },
   ];
 
@@ -36,19 +36,15 @@ export default function BenefitsNew() {
           <div>
             <p className="evr-eyebrow">The Solution</p>
             <h2 id="evr-solution-title">
-              Identity card issued by your brand at the moment of sale.
+              A Reference Card, issued by your brand at the moment of sale.
             </h2>
             <div className="evr-solution__body">
               <p>
-                Evrlink creates a card for each piece at purchase, so your
-                product details are recorded when they&apos;re most accurate.
-                Your brand decides what&apos;s included, and the customer has it
-                from day one.
+                Evrlink creates the card at checkout, when product details are
+                most accurate. You decide what it includes. Your customer
+                receives it by email at purchase and saves it to their phone.
               </p>
-              <p>
-                Your brand stays present long after the sale. Special details
-                are not lost, fragmented or disorganized.
-              </p>
+              <p>Your brand stays present in every detail.</p>
             </div>
           </div>
 
@@ -56,7 +52,7 @@ export default function BenefitsNew() {
             <article className="evc-card" aria-label="Example Evrlink digital record">
               <header className="evc-head">
                 <p className="evc-wordmark">EVRLINK</p>
-                <p className="evc-cardname">Digital Record</p>
+                <p className="evc-cardname">Reference Card</p>
               </header>
 
               <div className="evc-product">
@@ -86,7 +82,7 @@ export default function BenefitsNew() {
 
               <div className="evc-record">
                 <div>
-                  <h3>Authenticity Record</h3>
+                  <h3>RECORD DETAILS</h3>
                   <dl>
                     <dt className="evc-label">Record No.</dt>
                     <dd>EVR-0000-000000</dd>
@@ -122,7 +118,7 @@ export default function BenefitsNew() {
                     <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M8 2v8M4.5 6.8 8 10.3l3.5-3.5M2.5 11v2.5h11V11" />
                     </svg>
-                    <span>Save certificate</span>
+                    <span>Save Reference Card</span>
                   </span>
                 </div>
               </div>

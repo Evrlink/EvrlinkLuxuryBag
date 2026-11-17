@@ -30,8 +30,9 @@ export default function WhyNowNew() {
               maxWidth: "440px",
             }}
           >
-            The blockchain for global finance. Built by Coinbase, trusted by
-            leading institutions, and open to all.
+            Every Reference Card is recorded onchain on Base, a public
+            blockchain built by Coinbase. Once issued, the record is permanent
+            and cannot be changed.
           </p>
         </div>
       </div>
