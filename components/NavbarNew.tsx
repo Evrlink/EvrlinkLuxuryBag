@@ -52,8 +52,8 @@ export default function NavbarNew() {
         </div>
       </div>
       <div className="ev-nav__right">
-        <a href="/dashboard" className="ev-nav__login">
-          Dashboard login
+        <a href="https://dashboard.evrlink.com/dashboard/" className="ev-nav__login">
+          Store login
         </a>
         <a href="#contact" className="ev-nav__demo">
           Get a demo
