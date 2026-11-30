@@ -28,10 +28,27 @@ const frutiger = localFont({
   display: "swap",
 });
 
+const siteTitle = "Evrlink | Reference Cards for Luxury Brands";
+const siteDescription =
+  "Evrlink gives luxury brands a Reference Card for every piece sold. Issued at checkout, kept by your customer, recorded on Base.";
+
 export const metadata: Metadata = {
-  title: "Evrlink | Reference Cards for Luxury Brands",
-  description:
-    "Evrlink gives luxury brands a Reference Card for every piece sold. Issued at checkout, kept by your customer, recorded on Base.",
+  metadataBase: new URL("https://evrlink.com"),
+  title: siteTitle,
+  description: siteDescription,
+  alternates: { canonical: "https://evrlink.com" },
+  openGraph: {
+    type: "website",
+    url: "https://evrlink.com",
+    siteName: "Evrlink",
+    title: siteTitle,
+    description: siteDescription,
+  },
+  twitter: {
+    card: "summary",
+    title: siteTitle,
+    description: siteDescription,
+  },
 };
 
 export default function RootLayout({
