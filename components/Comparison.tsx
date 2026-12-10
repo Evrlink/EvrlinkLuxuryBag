@@ -106,7 +106,7 @@ export default function Comparison() {
           color: #141414;
           font-family: var(--font-frutiger), Frutiger, "Avenir Next", "Segoe UI", Arial, sans-serif;
           padding: 8px 0 36px;
-          scroll-margin-top: 80px;
+          scroll-margin-top: 88px;
         }
         #comparison .ev-intro {
           display: flex;

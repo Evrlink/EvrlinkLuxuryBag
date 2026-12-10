@@ -4,15 +4,20 @@ import { useEffect, useState } from "react";
 
 export default function NavbarNew() {
   const [onLight, setOnLight] = useState(false);
+  const [compact, setCompact] = useState(false);
 
   useEffect(() => {
     const nav = document.querySelector(".ev-nav");
     const sections = document.querySelectorAll("[data-nav='light']");
-    if (!nav || sections.length === 0) return;
+    if (!nav) return;
 
     let frame = 0;
     const update = () => {
-      const probe = nav.getBoundingClientRect().bottom - 1;
+      setCompact(window.scrollY > 24);
+
+      // Probe the bottom edge of the compact bar so the light/dark switch
+      // does not depend on whether the bar is currently expanded.
+      const probe = Math.min(nav.getBoundingClientRect().bottom, 88) - 1;
       let light = false;
       sections.forEach((section) => {
         const rect = section.getBoundingClientRect();
@@ -38,77 +43,140 @@ export default function NavbarNew() {
     };
   }, []);
 
+  const className = [
+    "ev-nav",
+    compact ? "ev-nav--compact" : "",
+    onLight ? "ev-nav--light" : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
+
   return (
-    <nav className={onLight ? "ev-nav ev-nav--light" : "ev-nav"}>
-      <div className="ev-nav__left">
+    <nav className={className}>
+      <div className="ev-nav__inner">
         <a href="/" className="ev-nav__logo" aria-label="Evrlink home">
-          EVRLINK
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/logo/nav-logo-dark.svg"
+            alt="Evrlink"
+            className="ev-nav__mark ev-nav__mark--dark"
+          />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/logo/nav-logo-light.svg"
+            alt=""
+            className="ev-nav__mark ev-nav__mark--light"
+            aria-hidden="true"
+          />
         </a>
-        <div className="ev-nav__links">
-          <a href="#problem">The Problem</a>
-          <a href="#benefits">Solution</a>
-          <a href="#comparison">Comparison</a>
-          <a href="#contact">Contact</a>
+        <div className="ev-nav__right">
+          <a href="https://dashboard.evrlink.com/dashboard/" className="ev-nav__login">
+            Store login
+          </a>
+          <a href="#contact" className="ev-nav__demo">
+            Get a demo
+          </a>
         </div>
-      </div>
-      <div className="ev-nav__right">
-        <a href="https://dashboard.evrlink.com/dashboard/" className="ev-nav__login">
-          Store login
-        </a>
-        <a href="#contact" className="ev-nav__demo">
-          Get a demo
-        </a>
       </div>
 
       <style>{`
+        /* Expanded (top of page): the bar melts into the hero. The logo (its
+           "E" mark) and the right-hand items hang from the same top line, and
+           the Get a demo button matches the height of the "E" mark. */
         .ev-nav {
-          position: sticky;
+          --nav-gutter: 32px;
+          --nav-pt: 32px;
+          --nav-pb: 24px;
+          --nav-logo: 72px;
+          position: fixed;
           top: 0;
+          left: 0;
+          right: 0;
           z-index: 50;
-          height: 80px;
+          height: var(--ev-nav-h);
           box-sizing: border-box;
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-          padding: 0 clamp(16px, 4.4vw, 56px);
-          background: rgba(250,249,246,.04);
-          border-bottom: 1px solid rgba(250,249,246,.09);
+          background: transparent;
+          --nav-line: transparent;
+          box-shadow: inset 0 -1px 0 var(--nav-line);
+          -webkit-backdrop-filter: blur(0px);
+          backdrop-filter: blur(0px);
+          color: #FAF9F6;
+          transition:
+            height .35s cubic-bezier(.2,.7,.2,1),
+            background .3s, box-shadow .3s, color .3s,
+            backdrop-filter .3s, -webkit-backdrop-filter .3s;
+        }
+        /* Compact (scrolled): a slim glass bar. */
+        .ev-nav--compact {
+          --nav-pt: 16px;
+          --nav-pb: 16px;
+          --nav-logo: 56px;
+          height: 88px;
+          background: rgba(42,42,42,.72);
+          --nav-line: rgba(250,249,246,.09);
           -webkit-backdrop-filter: blur(16px);
           backdrop-filter: blur(16px);
-          color: #FAF9F6;
-          transition: background .3s, border-color .3s, color .3s;
         }
         .ev-nav--light {
           background: rgba(255,255,255,.86);
-          border-bottom-color: rgba(20,20,20,.12);
+          --nav-line: rgba(20,20,20,.12);
           color: #141414;
         }
-        .ev-nav__left { display: flex; align-items: center; gap: 44px; }
+        .ev-nav__inner {
+          width: 100%;
+          height: 100%;
+          padding-left: var(--nav-gutter);
+          padding-right: var(--nav-gutter);
+          padding-top: var(--nav-pt);
+          padding-bottom: var(--nav-pb);
+          display: flex;
+          align-items: flex-start;
+          justify-content: space-between;
+          gap: 32px;
+          transition: padding .35s cubic-bezier(.2,.7,.2,1);
+        }
+        .ev-nav--compact .ev-nav__inner { align-items: center; }
         .ev-nav__logo {
-          font-size: 14px;
-          font-weight: 600;
-          letter-spacing: 5.9px;
+          display: inline-flex;
+          align-items: center;
           color: #FAF9F6;
           text-decoration: none;
         }
-        .ev-nav__links { display: flex; gap: 30px; font-size: 14px; }
-        .ev-nav__links a,
+        .ev-nav__mark {
+          height: var(--nav-logo);
+          width: auto;
+          display: block;
+          transition: height .35s cubic-bezier(.2,.7,.2,1);
+        }
+        .ev-nav__mark--light { display: none; }
+        .ev-nav--light .ev-nav__mark--dark { display: none; }
+        .ev-nav--light .ev-nav__mark--light { display: block; }
         .ev-nav__login {
           color: #FAF9F6;
           text-decoration: none;
+          letter-spacing: 0.02em;
           transition: color .3s;
         }
-        .ev-nav__links a:hover,
         .ev-nav__login:hover { color: rgba(250,249,246,.65); }
         .ev-nav--light .ev-nav__logo,
-        .ev-nav--light .ev-nav__links a,
         .ev-nav--light .ev-nav__login { color: #141414; }
-        .ev-nav--light .ev-nav__links a:hover,
         .ev-nav--light .ev-nav__login:hover { color: rgba(20,20,20,.55); }
-        .ev-nav__right { display: flex; align-items: center; gap: 22px; font-size: 14px; }
+        /* The "E" mark is 150/249 of the logo height; the right-hand group is
+           exactly that tall, so its top and bottom line up with the mark. */
+        .ev-nav__right {
+          display: flex;
+          align-items: center;
+          gap: 32px;
+          font-size: 14px;
+          white-space: nowrap;
+          height: calc(var(--nav-logo) * 0.6024);
+        }
+        .ev-nav--compact .ev-nav__right { height: auto; }
         .ev-nav__demo {
           display: inline-flex;
           align-items: center;
+          height: 100%;
+          min-height: 40px;
           background: #FAF9F6;
           color: #141414;
           border-radius: 999px;
@@ -118,11 +186,16 @@ export default function NavbarNew() {
           transition: background-color .45s ease, color .45s ease;
         }
         .ev-nav__demo:hover { background: #E9E3D7; color: #000; }
-        @media (max-width: 860px) {
-          .ev-nav__links { display: none; }
+        .ev-nav--compact .ev-nav__demo { height: auto; min-height: 0; }
+        @media (max-width: 720px) {
+          .ev-nav { --nav-gutter: 24px; --nav-pt: 16px; --nav-pb: 16px; --nav-logo: 56px; }
+          .ev-nav--compact { --nav-pt: 12px; --nav-pb: 12px; --nav-logo: 48px; height: 72px; }
         }
         @media (max-width: 480px) {
           .ev-nav__login { display: none; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .ev-nav, .ev-nav__inner, .ev-nav__mark { transition: none; }
         }
       `}</style>
     </nav>

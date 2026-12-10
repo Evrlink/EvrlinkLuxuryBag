@@ -68,10 +68,10 @@ export default function HeroNew() {
         .ev-hero {
           position: relative;
           overflow: hidden;
-          min-height: calc(min(100vh, 900px) - 152px);
-          min-height: calc(min(100svh, 900px) - 152px);
-          margin-top: -80px;
-          padding-top: 80px;
+          min-height: calc(min(100vh, 900px) - 64px - var(--ev-nav-h));
+          min-height: calc(min(100svh, 900px) - 64px - var(--ev-nav-h));
+          margin-top: 0;
+          padding-top: var(--ev-nav-h);
           box-sizing: content-box;
           background: #2A2A2A;
           color: #FAF9F6;

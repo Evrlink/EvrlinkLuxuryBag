@@ -206,6 +206,16 @@ a {
   --ev-teal: #00B2C7;
   --ev-teal-dim: rgba(0, 178, 199, 0.18);
   --ev-teal-bg: rgba(0, 178, 199, 0.06);
+
+  /* Height of the expanded navbar at the top of the page.
+     = top inset (32) + logo (72) + bottom space (24). Keep in sync with NavbarNew. */
+  --ev-nav-h: 128px;
+}
+
+@media (max-width: 720px) {
+  :root {
+    --ev-nav-h: 88px; /* 16 + 56 + 16 */
+  }
 }
 
 /* ── Teal-trace animated pill button ───────────────────────────── */
