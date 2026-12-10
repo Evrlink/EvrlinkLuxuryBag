@@ -76,7 +76,7 @@ export default function WhyNowNew() {
 /* Base Sans headline: Medium, -2% tracking, 110% leading (Inter Tight fallback). */
 .ev-infra__title {
   font-weight: 500;
-  font-size: clamp(32px, 2.8vw, 44px);
+  font-size: clamp(30px, 3.2vw, 48px);
   line-height: 1.1;
   letter-spacing: -0.02em;
   color: #0a0b0d;

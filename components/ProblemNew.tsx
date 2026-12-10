@@ -91,24 +91,28 @@ export default function ProblemNew() {
           align-items: center;
         }
         .ev-record__eyebrow {
-          font-size: 12px;
-          letter-spacing: 3px;
+          /* Matches the eyebrow and heading in "The Solution" section. */
+          margin: 0 0 28px;
+          font-size: 13px;
+          font-weight: 600;
+          letter-spacing: 0.24em;
           text-transform: uppercase;
-          color: #5E5B57;
-          margin-bottom: 24px;
+          color: #6e6e6e;
         }
         .ev-record h2 {
-          margin: 0 0 24px;
+          margin: 0 0 30px;
           font-weight: 400;
-          font-size: clamp(30px, 2.8vw, 40px);
-          line-height: 1.12;
+          color: #141414;
+          font-size: clamp(30px, 3.2vw, 48px);
+          line-height: 1.14;
           letter-spacing: -0.02em;
+          text-wrap: balance;
         }
         .ev-record p {
           margin: 0;
           font-size: 18px;
-          line-height: 1.55;
-          color: #4A4744;
+          line-height: 1.7;
+          color: #4d4d4d;
         }
         .ev-orbit {
           position: relative;

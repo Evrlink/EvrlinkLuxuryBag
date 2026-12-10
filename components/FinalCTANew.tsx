@@ -279,8 +279,8 @@ export default function FinalCTANew() {
         .ev-thread__contact h2 {
           margin: 0;
           font-weight: 400;
-          font-size: clamp(32px, 3.75vw, 48px);
-          line-height: 1.15;
+          font-size: clamp(30px, 3.2vw, 48px);
+          line-height: 1.14;
           letter-spacing: -0.02em;
         }
         .ev-thread form {

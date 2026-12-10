@@ -121,10 +121,10 @@ export default function Comparison() {
         }
         #comparison h2 {
           margin: 0;
-          font-size: 46px;
-          line-height: 1.12;
+          font-size: clamp(30px, 3.2vw, 48px);
+          line-height: 1.14;
           font-weight: 400;
-          letter-spacing: -1px;
+          letter-spacing: -0.02em;
         }
         #comparison .ev-scroll { overflow-x: auto; }
         #comparison .ev-table { position: relative; }
@@ -203,7 +203,6 @@ export default function Comparison() {
         }
         @media (max-width: 860px) {
           #comparison { padding: 4px 0 32px; }
-          #comparison h2 { font-size: 34px; }
         }
         @media (max-width: 720px) {
           #comparison .ev-label {
