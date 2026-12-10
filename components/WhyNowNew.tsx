@@ -7,11 +7,12 @@ import { baseBody, baseHeadline, baseMono } from "./baseFont";
  *  - Base type system via Base's official fallbacks (Inter Tight / Inter / Roboto Mono)
  *  - Base palette values only (grays #0A0B0D, #32353D, #5B616E; Base Blue in the Square)
  *  - copy follows Base's Messaging guide (https://brand.base.org/messaging#writing-guidelines):
- *      · be a bridge: "onchain" is explained in plain words ("a public ledger no one can edit")
- *      · concrete example over abstract concept (resale: the next owner sees the history)
+ *      · concrete example over abstract concept (resale: the next owner sees the details)
  *      · active voice, short sentences, plain words, no jargon, no "and more", no superlatives
  *      · "Base" (not "the Base blockchain"); "onchain" is one word; headline in title case
  *      · no "partnership" claim; Coinbase only as Base's own descriptor ("incubated at Coinbase")
+ *      · copy supplied by the client; "Base" is always capitalized (Editorial Style Guide:
+ *        always refer to Base as "Base", never BASE / Base Chain / Base Network).
  *  - no Base logotype or hand-built lockup here
  */
 export default function WhyNowNew() {
@@ -44,9 +45,9 @@ export default function WhyNowNew() {
             .
           </h2>
           <p className={`ev-infra__body ${baseBody.className}`}>
-            Every Identity Card has a record onchain, a public ledger no one can
-            edit. Sell the piece again and the next owner sees its history. Base,
-            an open network incubated at Coinbase, keeps that record.
+            Every Identity Card has a record onchain, on Base. Sell the piece
+            again and the next owner sees its details. Base, incubated at
+            Coinbase, keeps that record.
           </p>
         </div>
       </div>
