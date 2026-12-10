@@ -67,7 +67,7 @@ export default function Comparison() {
     <section id="comparison" data-nav="light">
       <div className="ev-container">
         <div className="ev-intro">
-          <div className="ev-kicker">THE DIFFERENCE</div>
+          <div className="ev-kicker">The Difference</div>
           <h2>
             Beyond authentication.
             <br />
@@ -111,13 +111,15 @@ export default function Comparison() {
         #comparison .ev-intro {
           display: flex;
           flex-direction: column;
-          gap: 14px;
           padding-bottom: 28px;
         }
         #comparison .ev-kicker {
-          font-size: 12px;
-          letter-spacing: 3px;
-          color: #5E5B57;
+          margin: 0 0 28px;
+          font-size: 13px;
+          font-weight: 600;
+          letter-spacing: 0.24em;
+          text-transform: uppercase;
+          color: #6e6e6e;
         }
         #comparison h2 {
           margin: 0;
