@@ -3,7 +3,9 @@
 import { useEffect, useState } from "react";
 
 export default function NavbarNew() {
-  const [onLight, setOnLight] = useState(false);
+  // The page opens on the light hero, so start in the light style to avoid a
+  // flash of white text on the light background before the scroll check runs.
+  const [onLight, setOnLight] = useState(true);
   const [compact, setCompact] = useState(false);
 
   useEffect(() => {
@@ -117,8 +119,14 @@ export default function NavbarNew() {
           -webkit-backdrop-filter: blur(16px);
           backdrop-filter: blur(16px);
         }
+        /* At the top of the page the bar stays transparent so it melts into
+           the light hero; only the scrolled bar gets the glass fill. */
+        .ev-nav--light:not(.ev-nav--compact) {
+          background: transparent;
+          --nav-line: transparent;
+        }
         .ev-nav--light {
-          background: rgba(255,255,255,.86);
+          background: rgba(236,238,240,.86);
           --nav-line: rgba(20,20,20,.12);
           color: #141414;
         }
@@ -160,7 +168,7 @@ export default function NavbarNew() {
         }
         .ev-nav__login:hover { color: rgba(250,249,246,.65); }
         .ev-nav--light .ev-nav__logo,
-        .ev-nav--light .ev-nav__login { color: #141414; }
+        .ev-nav--light .ev-nav__login { color: #2A2A2A; }
         .ev-nav--light .ev-nav__login:hover { color: rgba(20,20,20,.55); }
         /* The "E" mark is 150/249 of the logo height. The right-hand group is
            exactly that tall and starts on the same top line, so the button's
@@ -187,6 +195,9 @@ export default function NavbarNew() {
           transition: background-color .45s ease, color .45s ease;
         }
         .ev-nav__demo:hover { background: #E9E3D7; color: #000; }
+        /* On light backgrounds the button turns dark so it stays visible. */
+        .ev-nav--light .ev-nav__demo { background: #2A2A2A; color: #FAF9F6; }
+        .ev-nav--light .ev-nav__demo:hover { background: #C9AD79; color: #141414; }
         .ev-nav--compact .ev-nav__demo { height: auto; padding: 10px 20px; }
         @media (max-width: 720px) {
           .ev-nav { --nav-gutter: 24px; --nav-pt: 16px; --nav-pb: 16px; --nav-logo: 48px; }

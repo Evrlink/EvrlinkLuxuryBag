@@ -71,6 +71,11 @@ export default function ProblemNew() {
             radial-gradient(45% 50% at 78% 65%, rgba(15,20,24,.04), rgba(0,0,0,0) 65%);
           filter: blur(100px) saturate(1.15);
           animation: evOrbs 30s ease-in-out infinite alternate;
+          /* Fade the tint in from the top so this section starts on the same
+             plain color the hero ends on. The orbs layer starts 25% of the
+             section height above the section (16.67% of its own height). */
+          -webkit-mask-image: linear-gradient(to bottom, transparent 16.67%, #000 calc(16.67% + 220px));
+          mask-image: linear-gradient(to bottom, transparent 16.67%, #000 calc(16.67% + 220px));
           pointer-events: none;
         }
         .ev-record__grain {

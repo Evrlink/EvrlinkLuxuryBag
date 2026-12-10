@@ -41,7 +41,7 @@ export default function HeroNew() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="ev-hero">
+    <section ref={sectionRef} className="ev-hero" data-nav="light">
       <div ref={glowRef} className="ev-hero__glow" aria-hidden />
       <div className="ev-hero__content">
         <h1>
@@ -74,8 +74,10 @@ export default function HeroNew() {
           margin-top: 0;
           padding-top: var(--ev-nav-h);
           box-sizing: content-box;
-          background: #2A2A2A;
-          color: #FAF9F6;
+          /* Same base color as the "Continue the story" section below, so the
+             top of the page reads as one surface. */
+          background: #ECEEF0;
+          color: #2A2A2A;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -87,7 +89,7 @@ export default function HeroNew() {
           width: 760px;
           height: 760px;
           border-radius: 50%;
-          background: radial-gradient(closest-side, rgba(250,249,246,.09), rgba(250,249,246,0));
+          background: radial-gradient(closest-side, rgba(0,178,199,.08), rgba(0,178,199,0));
           transition: transform 1.6s cubic-bezier(.16,1,.3,1);
           pointer-events: none;
         }
@@ -115,7 +117,7 @@ export default function HeroNew() {
         .ev-hero__rule {
           width: 120px;
           height: 1px;
-          background: rgba(250,249,246,.35);
+          background: rgba(20,20,20,.3);
           animation: evDraw .9s ease-out .3s backwards;
         }
         .ev-hero p {
@@ -123,14 +125,14 @@ export default function HeroNew() {
           max-width: 620px;
           font-size: clamp(17px, 1.6vw, 20px);
           line-height: 1.45;
-          color: rgba(250,249,246,.78);
+          color: #4A4744;
           animation: evNudge .8s ease-out .2s backwards;
         }
         .ev-hero__cta {
           display: inline-flex;
           align-items: center;
-          background: #FAF9F6;
-          color: #141414;
+          background: #2A2A2A;
+          color: #FAF9F6;
           border-radius: 999px;
           font-size: 15px;
           padding: 15px 28px;
@@ -138,7 +140,7 @@ export default function HeroNew() {
           transition: background-color 200ms ease, color 200ms ease;
           animation: evNudge .8s ease-out .3s backwards;
         }
-        .ev-hero__cta:hover { background: #C9AD79; color: #242424; }
+        .ev-hero__cta:hover { background: #C9AD79; color: #141414; }
         @keyframes evWord {
           from { opacity: .55; transform: translateY(10px); }
           to { opacity: 1; transform: none; }
