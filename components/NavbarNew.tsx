@@ -80,14 +80,14 @@ export default function NavbarNew() {
       </div>
 
       <style>{`
-        /* Expanded (top of page): the bar melts into the hero. The logo (its
-           "E" mark) and the right-hand items hang from the same top line, and
-           the Get a demo button matches the height of the "E" mark. */
+        /* Expanded (top of page): the bar melts into the hero. The logo's "E"
+           mark and the right-hand items start on the same top line, and the
+           Get a demo button is exactly as tall as the "E" mark. */
         .ev-nav {
           --nav-gutter: 32px;
-          --nav-pt: 32px;
-          --nav-pb: 24px;
-          --nav-logo: 72px;
+          --nav-pt: 20px;
+          --nav-pb: 20px;
+          --nav-logo: 56px;
           position: fixed;
           top: 0;
           left: 0;
@@ -108,10 +108,10 @@ export default function NavbarNew() {
         }
         /* Compact (scrolled): a slim glass bar. */
         .ev-nav--compact {
-          --nav-pt: 16px;
-          --nav-pb: 16px;
-          --nav-logo: 56px;
-          height: 88px;
+          --nav-pt: 14px;
+          --nav-pb: 14px;
+          --nav-logo: 52px;
+          height: 80px;
           background: rgba(42,42,42,.72);
           --nav-line: rgba(250,249,246,.09);
           -webkit-backdrop-filter: blur(16px);
@@ -135,6 +135,7 @@ export default function NavbarNew() {
           gap: 32px;
           transition: padding .35s cubic-bezier(.2,.7,.2,1);
         }
+        /* Scrolled: a slim bar, so everything is simply centered. */
         .ev-nav--compact .ev-nav__inner { align-items: center; }
         .ev-nav__logo {
           display: inline-flex;
@@ -161,8 +162,9 @@ export default function NavbarNew() {
         .ev-nav--light .ev-nav__logo,
         .ev-nav--light .ev-nav__login { color: #141414; }
         .ev-nav--light .ev-nav__login:hover { color: rgba(20,20,20,.55); }
-        /* The "E" mark is 150/249 of the logo height; the right-hand group is
-           exactly that tall, so its top and bottom line up with the mark. */
+        /* The "E" mark is 150/249 of the logo height. The right-hand group is
+           exactly that tall and starts on the same top line, so the button's
+           top and bottom line up with the mark. */
         .ev-nav__right {
           display: flex;
           align-items: center;
@@ -176,20 +178,21 @@ export default function NavbarNew() {
           display: inline-flex;
           align-items: center;
           height: 100%;
-          min-height: 40px;
           background: #FAF9F6;
           color: #141414;
           border-radius: 999px;
           font-size: 14px;
-          padding: 12px 22px;
+          padding: 0 22px;
           text-decoration: none;
           transition: background-color .45s ease, color .45s ease;
         }
         .ev-nav__demo:hover { background: #E9E3D7; color: #000; }
-        .ev-nav--compact .ev-nav__demo { height: auto; min-height: 0; }
+        .ev-nav--compact .ev-nav__demo { height: auto; padding: 10px 20px; }
         @media (max-width: 720px) {
-          .ev-nav { --nav-gutter: 24px; --nav-pt: 16px; --nav-pb: 16px; --nav-logo: 56px; }
-          .ev-nav--compact { --nav-pt: 12px; --nav-pb: 12px; --nav-logo: 48px; height: 72px; }
+          .ev-nav { --nav-gutter: 24px; --nav-pt: 16px; --nav-pb: 16px; --nav-logo: 48px; }
+          .ev-nav--compact { --nav-pt: 12px; --nav-pb: 12px; --nav-logo: 40px; height: 64px; }
+          .ev-nav__demo { height: auto; min-height: 36px; padding: 0 18px; }
+          .ev-nav--compact .ev-nav__demo { min-height: 0; padding: 8px 16px; }
         }
         @media (max-width: 480px) {
           .ev-nav__login { display: none; }

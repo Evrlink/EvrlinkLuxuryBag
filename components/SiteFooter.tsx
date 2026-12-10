@@ -46,7 +46,7 @@ export default function SiteFooter() {
            text lines up with the "E" mark (150/249 of the logo height). */
         .ev-footer {
           --ft-gutter: 32px;
-          --ft-logo: 72px;
+          --ft-logo: 56px;
           padding: 32px 0;
         }
         .ev-footer__inner {
@@ -95,7 +95,7 @@ export default function SiteFooter() {
         }
         .ev-footer__links { gap: 40px; }
         @media (max-width: 720px) {
-          .ev-footer { --ft-gutter: 24px; --ft-logo: 56px; padding: 24px 0; }
+          .ev-footer { --ft-gutter: 24px; --ft-logo: 48px; padding: 24px 0; }
           .ev-footer__inner { flex-wrap: wrap; }
           .ev-footer__links { gap: 24px; }
         }

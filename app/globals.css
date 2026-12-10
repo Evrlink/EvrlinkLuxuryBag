@@ -208,13 +208,13 @@ a {
   --ev-teal-bg: rgba(0, 178, 199, 0.06);
 
   /* Height of the expanded navbar at the top of the page.
-     = top inset (32) + logo (72) + bottom space (24). Keep in sync with NavbarNew. */
-  --ev-nav-h: 128px;
+     = top inset (20) + logo (56) + bottom space (20). Keep in sync with NavbarNew. */
+  --ev-nav-h: 96px;
 }
 
 @media (max-width: 720px) {
   :root {
-    --ev-nav-h: 88px; /* 16 + 56 + 16 */
+    --ev-nav-h: 80px; /* 16 + 48 + 16 */
   }
 }
 
