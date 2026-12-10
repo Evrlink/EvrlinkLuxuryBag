@@ -12,7 +12,7 @@ export default function ProblemNew() {
 
       <div className="ev-record__inner">
         <div>
-          <div className="ev-record__eyebrow">A Digital Reference</div>
+          <div className="ev-record__eyebrow">Continue the story</div>
           <h2>Important details don&apos;t get lost.</h2>
           <p>
             Receipts get lost. Details get forgotten. An Identity Card keeps the
