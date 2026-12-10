@@ -121,12 +121,18 @@ export default function HertroveCard() {
           </p>
           <p>
             Built on
-            <a className="hv-baselink" href="https://www.base.org/" target="_blank" rel="noopener noreferrer">
+            <a
+              className="hv-baselogo"
+              href="https://www.base.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Base"
+            >
+              {/* Official Base logotype, unaltered; clear space on each side >= the Square. */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img className="hv-base" src="/card/base-square-blue.png" alt="" />
-              Base
+              <img src="/brand/base-logotype-blue.svg" alt="" width={1280} height={324} />
             </a>
-            , incubated at Coinbase
+            incubated by Coinbase
           </p>
         </footer>
       </article>
@@ -182,7 +188,12 @@ export default function HertroveCard() {
 .hv-foot img { display: inline-block; width: auto; }
 .hv-badge { height: 1.15em; vertical-align: -0.22em; margin-left: 4px; }
 .hv-wordmark { height: max(calc(13 * var(--u)), 8px); vertical-align: baseline; margin-left: 8px; }
-.hv-baselink { color: inherit; text-decoration: none; }
+/* Official Base logotype lockup (https://brand.base.org/core-identifiers). Scaled so the "b"
+   ascender matches the surrounding text's ascender height (0.8em). Never resize its parts,
+   recolor, or retype it. The Square is ~0.72 of the lockup height (~0.58em), so 0.6em side
+   margins give clear space >= the Square on both sides. */
+.hv-baselogo { display: inline-block; height: 0.8em; margin: 0 0.6em; vertical-align: -0.06em; line-height: 0; }
+.hv-baselogo img { display: block; height: 100%; width: auto; }
 .hv-base { width: max(calc(14 * var(--u)), 8px) !important; height: max(calc(14 * var(--u)), 8px); vertical-align: -0.06em; margin: 0 7px; }
 
 /* Narrow containers: scale up and stack so text stays readable. */
