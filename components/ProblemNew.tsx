@@ -13,11 +13,12 @@ export default function ProblemNew() {
       <div className="ev-record__inner">
         <div>
           <div className="ev-record__eyebrow">A Digital Reference</div>
-          <h2>The story continues after checkout.</h2>
+          <h2>Important details don&apos;t get lost.</h2>
           <p>
             Receipts get lost. Details get forgotten. An Identity Card keeps the
-            designer, materials, collection and purchase date together, so the
-            piece keeps its meaning and its proof.
+            designer, collection and other special data together, so the piece
+            keeps its meaning and clearly carries value forward. Special pieces
+            deserve a story that continues after sale.
           </p>
         </div>
 
@@ -81,11 +82,12 @@ export default function ProblemNew() {
         }
         .ev-record__inner {
           position: relative;
-          max-width: 1040px;
+          max-width: 1160px;
           margin: 0 auto;
           display: grid;
-          grid-template-columns: minmax(0, 460px) minmax(0, 1fr);
-          gap: clamp(48px, 7vw, 100px);
+          /* Left column is wide enough for the heading to hold to two lines. */
+          grid-template-columns: minmax(0, 540px) minmax(0, 1fr);
+          gap: clamp(40px, 6vw, 90px);
           align-items: center;
         }
         .ev-record__eyebrow {
@@ -98,7 +100,7 @@ export default function ProblemNew() {
         .ev-record h2 {
           margin: 0 0 24px;
           font-weight: 400;
-          font-size: clamp(34px, 3.75vw, 48px);
+          font-size: clamp(30px, 2.8vw, 40px);
           line-height: 1.12;
           letter-spacing: -0.02em;
         }
@@ -110,7 +112,7 @@ export default function ProblemNew() {
         }
         .ev-orbit {
           position: relative;
-          width: min(460px, 78vw);
+          width: min(460px, 100%);
           aspect-ratio: 1;
           margin: 0 auto;
         }
@@ -193,7 +195,7 @@ export default function ProblemNew() {
         }
         @media (max-width: 820px) {
           .ev-record__inner { grid-template-columns: 1fr; }
-          .ev-orbit { margin-top: 40px; }
+          .ev-orbit { margin-top: 40px; width: min(460px, 78vw); }
         }
         @media (prefers-reduced-motion: reduce) {
           .ev-record__orbs,
