@@ -55,9 +55,10 @@ export default function HeroNew() {
         </h1>
         <div className="ev-hero__rule" aria-hidden />
         <p>
-          Every piece you sell leaves with a Reference Card. Your story, your
-          heritage and every detail of the piece, kept by your customer long
-          after the first sale.
+          Every piece you sell leaves with a data-rich Identity Card that
+          continues your story, heritage, authenticity and product detail
+          after sale. Your continued full story kept and referenced by your
+          customer. Easy to deploy, no app needed.
         </p>
         <a href="#contact" className="ev-hero__cta">
           Request meeting

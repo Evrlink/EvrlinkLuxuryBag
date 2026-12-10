@@ -28,9 +28,9 @@ const frutiger = localFont({
   display: "swap",
 });
 
-const siteTitle = "Evrlink | Reference Cards for Luxury Brands";
+const siteTitle = "Evrlink | Identity Cards for Luxury Brands";
 const siteDescription =
-  "Evrlink gives luxury brands a Reference Card for every piece sold. Issued at checkout, kept by your customer, recorded on Base.";
+  "Evrlink gives luxury brands an Identity Card for every piece sold. Issued at checkout, kept by your customer, recorded on Base.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://evrlink.com"),

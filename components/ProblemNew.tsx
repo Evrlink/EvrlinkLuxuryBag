@@ -15,7 +15,7 @@ export default function ProblemNew() {
           <div className="ev-record__eyebrow">A Digital Reference</div>
           <h2>The story continues after checkout.</h2>
           <p>
-            Receipts get lost. Details get forgotten. A Reference Card keeps the
+            Receipts get lost. Details get forgotten. An Identity Card keeps the
             designer, materials, collection and purchase date together, so the
             piece keeps its meaning and its proof.
           </p>

@@ -110,7 +110,7 @@ export default function HertroveCard() {
           <p>
             This record was created at purchase and cannot be altered.
             <br />
-            The Evrlink Card travels with the piece on resale, so you maintain value and future owners can verify its authentication and ownership history.
+            The Evrlink Identity Card travels with the piece on resale, so you maintain value and future owners can verify its authentication and ownership history.
           </p>
           <p>
             Purchased from HERTROVE. Record secured by{" "}

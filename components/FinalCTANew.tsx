@@ -192,7 +192,7 @@ export default function FinalCTANew() {
       <div className="ev-thread__contact">
         <div>
           <div className="ev-thread__eyebrow">Reach out and connect</div>
-          <h2>See how Reference Cards work for your brand.</h2>
+          <h2>See how Identity Cards work for your brand.</h2>
         </div>
         <form onSubmit={handleSubmit}>
           <div className="ev-field">

@@ -30,7 +30,7 @@ export default function WhyNowNew() {
               maxWidth: "440px",
             }}
           >
-            Every Reference Card is recorded onchain on Base, a public
+            Every Identity Card is recorded onchain on Base, a public
             blockchain built by Coinbase. Once issued, the record is permanent
             and cannot be changed.
           </p>
