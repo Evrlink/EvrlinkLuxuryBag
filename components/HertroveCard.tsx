@@ -119,11 +119,19 @@ export default function HertroveCard() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img className="hv-wordmark" src="/card/evrlink-wordmark.png" alt="Evrlink" />.
           </p>
-          <p>
+          <p className="hv-built">
             Built on
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className="hv-base" src="/card/base-square-blue.png" alt="" />
-            Base, incubated at Coinbase
+            <a
+              className="hv-lockup"
+              href="https://www.base.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Base"
+            >
+              {/* Official Base logotype, unaltered. Clear space around it >= the Square. */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/base-logotype-blue.svg" alt="" width={1280} height={324} />
+            </a>
           </p>
         </footer>
       </article>
@@ -179,7 +187,13 @@ export default function HertroveCard() {
 .hv-foot img { display: inline-block; width: auto; }
 .hv-badge { height: 1.15em; vertical-align: -0.22em; margin-left: 4px; }
 .hv-wordmark { height: max(calc(13 * var(--u)), 8px); vertical-align: baseline; margin-left: 8px; }
-.hv-base { width: max(calc(14 * var(--u)), 8px) !important; height: max(calc(14 * var(--u)), 8px); vertical-align: -0.06em; margin: 0 7px; }
+/* Official Base logotype lockup (https://brand.base.org). Never resize its parts,
+   recolor it, or rebuild it from the Square plus text. Clear space on every side
+   equals the Square, which is ~0.19 of the lockup width, so --bw * 0.19 is used
+   as the gap on all sides. */
+.hv-built { display: flex; align-items: center; --bw: max(calc(104 * var(--u)), 64px); gap: calc(var(--bw) * 0.19); padding-top: calc(var(--bw) * 0.19 - 20 * var(--u)); }
+.hv-lockup { display: block; line-height: 0; }
+.hv-lockup img { display: block; width: var(--bw); height: auto; }
 
 /* Narrow containers: scale up and stack so text stays readable. */
 @container (max-width: 479px) {
