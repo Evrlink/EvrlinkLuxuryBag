@@ -45,9 +45,8 @@ export default function WhyNowNew() {
             .
           </h2>
           <p className={`ev-infra__body ${baseBody.className}`}>
-            Every Identity Card has a record onchain, on Base. Sell the piece
-            again and the next owner sees its details. Base, incubated at
-            Coinbase, keeps that record.
+            Every Identity Card has a record onchain, on Base. Base, incubated
+            at Coinbase, keeps that record.
           </p>
         </div>
       </div>
